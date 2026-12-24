@@ -5,7 +5,7 @@ on: workflow_dispatch
 
 #Environment variables https://docs.github.com/en/actions/learn-github-actions/environment-variables
 env:
-  RESOURCE-GROUP: rg-eshoponweb-northswitzerland
+  RESOURCE-GROUP: rg-eshoponweb-nortswitzerland
   LOCATION: westeurope
   TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: c134bbca-bc1b-4414-822a-d619d8353fa5
